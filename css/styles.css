@@ -1,0 +1,250 @@
+html, body {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #f8f8f8;
+}
+
+#logo {
+    width: 45px;
+    padding: 30px 36px;
+}
+
+.container {
+    display: grid;
+    grid-template-areas: 
+        "menu content profiles";
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 3px;
+}
+
+.container nav.menu {
+    grid-row: 1 / -1;
+    grid-area: menu;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    height: 100vh;
+    width: 7vw;
+    transition: all 0.3s ease;
+}
+
+.container nav.menu:hover {
+    width: 17vw;
+}
+
+.container div.content {
+    grid-area: content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container div.profiles {
+    grid-area: profiles;
+}
+
+nav {
+    background-color: white;
+    position: fixed;
+}
+
+.anchor {
+    text-decoration: none;
+    color: black;
+    display: none;
+    transition: font-weight 0s ease, opacity 0.5s ease;
+    font-size: 20px;
+    opacity: 0;
+}
+
+.anchor:hover {
+    font-weight: bold;
+}
+
+.nav-link {
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+}
+
+.fade-in {
+    opacity: 1;
+}
+
+#stories {
+    margin-top: 20px;
+    padding-left: 15px;
+    padding-bottom: 10px;
+    width: 585px;
+    height: 125px;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 1px;
+}
+
+.profile-picture {
+    margin: 10px;
+    border: solid #ff6bdf 2px;
+    height: 50px;
+    width: 50px;
+    padding: 10px;
+    border-radius: 100%;
+    background-color: white;
+    transition: background-color 0.5s ease;
+}
+
+.profile-picture:hover {
+    background-color: #e6e6e6;
+    cursor: pointer;
+}
+
+.profile-picture h5 {
+    text-align: center;
+    margin-top: 27px;
+}
+
+.profile {
+    margin: 7px 0 0 5px;
+}
+
+.post {
+    margin: 20px;
+    display: flex;
+    width: 600px;
+    height: auto;
+    padding-bottom: 20px;
+    align-items: center;
+    background-color: white;
+    border: solid #bebebe 1px;
+    border-radius: 10px;
+}
+
+.post-content {
+    width: 100%;
+    height: 100%;
+}
+
+.post-header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.post-header a {
+    text-decoration: none;
+    color: #0059ff;
+    font-size: 15px;
+}
+
+.post-content img {
+    width: 100%;
+}
+
+.post-content button {
+    border: none;
+    background-color: white;
+}
+
+.post-content h5 {
+    padding-left: 16px;
+    margin: 0;
+}
+
+.profiles {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    margin-right: 20px;
+    width: 600px;
+    height: 320px;
+    padding: 30px 5px;
+}
+
+.profile-post {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    border: solid #ff6bdf 2px;
+    margin: 10px;
+    background-color: white;
+    transition: background-color 0.5s ease;
+}
+
+.profile-post:hover {
+    background-color: #e6e6e6;
+    cursor: pointer;
+}
+
+.profile-mini {
+    padding: 11px 10px;
+}
+
+.user-info {
+    padding-top: 17px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.user-info h4, h6 {
+    padding: 0;
+    margin: 0;
+}
+
+.more {
+    padding-top: 25px;
+    padding-left: 63%;
+}
+
+.more:hover {
+    cursor: pointer;
+}
+
+.icon {
+    padding: 10px 10px 20px 10px;
+    transition: all 0.2s ease;
+}
+
+.icon:hover {
+    scale: 1.05;
+}
+
+.bookmark {
+    margin-left: 47%;
+}
+
+.like {
+    color: red;
+}
+
+#icons {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+#nav-items {
+    display: flex;
+    flex-direction: row;
+}
+
+#links {
+    margin-left: -40px;
+    padding-top: 25px;
+    padding-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 49px;
+    transition: margin-left 0.6s ease;
+}
+
+#links.is-hovered {
+    margin-left: -20px;
+}
