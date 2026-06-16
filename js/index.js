@@ -20,11 +20,13 @@ const postElement = (source, user) => {
                     <i class="fa-solid fa-ellipsis-h more"></i>
                 </div>
                 <img class="post-image" src=${source} alt="">
-                <i class="fa-regular fa-heart fa-2x icon" onclick="toggleHeart(this)"></i>
-                <i class="fa-regular fa-comment fa-2x icon"></i>
-                <i class="fa fa-refresh fa-2x icon"></i>
-                <i class="fa-regular fa-paper-plane fa-2x icon"></i>
-                <i class="fa-regular fa-bookmark fa-2x icon bookmark" onclick="toggleBookmark(this)"></i>
+                <div class="buttons">
+                    <i class="fa-regular fa-heart fa-2x icon" onclick="toggleHeart(this)"></i>
+                    <i class="fa-regular fa-comment fa-2x icon"></i>
+                    <i class="fa fa-refresh fa-2x icon"></i>
+                    <i class="fa-regular fa-paper-plane fa-2x icon"></i>
+                    <i class="fa-regular fa-bookmark fa-2x icon bookmark" onclick="toggleBookmark(this)"></i>
+                </div>
                 <h5>0 likes</h5>
                 <h5>Comments</h5>
             </div>
